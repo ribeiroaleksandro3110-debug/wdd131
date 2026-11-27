@@ -63,6 +63,13 @@ nav a:hover {
     text-decoration-color: #d7ecff;
 }
 
+nav a.ativo {
+    background-color: #1769aa;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #d7ecff;
+}
+
 @media screen and (max-width: 599px) {
     nav:not(.show) {
         display: none;
