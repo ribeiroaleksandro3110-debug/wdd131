@@ -68,7 +68,7 @@ const templos = [
   {
     nomeDoTemplo: "Yigo Guam",
     localizacao: "Yigo, Guam",
-    consagracao: "2020-05-02",
+    consagracao: "2022-05-22",
     area: 6861,
     urlDaImagem:
     "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/yigo-guam/400x250/yigo_guam_temple_2.jpg"
@@ -100,8 +100,8 @@ const templos = [
   {
     nomeDoTemplo: "Belém Brasil",
     localizacao: "Belém, Pará, Brasil",
-    consagracao: "2024-05-18",
-    area: 28000,
+    consagracao: "2022-11-20",
+    area: 28675,
     urlDaImagem:
       "https://churchofjesuschristtemples.org/assets/img/temples/belem-brazil-temple/belem-brazil-temple-31310-main.jpg"
   },
@@ -116,7 +116,7 @@ const templos = [
   {
     nomeDoTemplo: "Cobán Guatemala",
     localizacao: "Cobán, Guatemala",
-    consagracao: "2024-12-08",
+    consagracao: "2024-06-09",
     area: 8772,
     urlDaImagem:
       "https://churchofjesuschristtemples.org/assets/img/temples/coban-guatemala-temple/coban-guatemala-temple-46348-main.jpg"
@@ -125,7 +125,7 @@ const templos = [
     nomeDoTemplo: "Lisboa Portugal",
     localizacao: "Lisboa, Portugal",
     consagracao: "2019-09-15",
-    area: 25000,
+    area: 23730,
     urlDaImagem:
       "https://churchofjesuschristtemples.org/assets/img/temples/lisbon-portugal-temple/lisbon-portugal-temple-6315-main.jpg"
   }
