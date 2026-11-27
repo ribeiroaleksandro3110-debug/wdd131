@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="WDD 131 – Fundamentos da Web Dinâmica, Aleksandro Ribeiro Monteiro. Álbum de templos com layout responsivo.">
+
+    <meta name="author" content="Aleksandro R. Monteiro">
+
+    <title>Álbum do Templo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/templos-filtrados.css">
+    <link rel="stylesheet" href="estilos/templos-grandes-filtrados.css">
+
+    <script src="scripts/templos-filtrados.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="cabecalho">
+
+            <p>Álbum do Templo</p>
+
+            <button id="menu" type="button"
+                aria-label="Abrir menu"
+                aria-controls="navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="#">Página Inicial</a>
+                <a href="#">Antigo</a>
+                <a href="#">Novo</a>
+                <a href="#">Grande</a>
+                <a href="#">Pequeno</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <h1>Página Inicial</h1>
+
+        <section id="galeria-templos" class="galeria-templos" aria-label="Álbum de templos"></section>
+
+    </main>
+
+    <footer>
+        <p>
+            <span id="footer-texto1">
+                &copy; <span id="currentyear">2026</span>
+                😎 Aleksandro Ribeiro Monteiro 🤞 Pará!
+            </span>
+        </p>
+
+        <p>
+            Última modificação:
+            <span id="lastModified"></span>
+        </p>
+    </footer>
+
+</body>
+</html>
