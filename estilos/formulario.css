@@ -225,3 +225,24 @@ input[type="checkbox"] {
     white-space: nowrap;
     border: 0;
 }
+
+@media (max-width: 35rem) {
+    main {
+        width: min(100% - 1rem, 42rem);
+        margin: 1rem auto;
+    }
+
+    form,
+    .confirmation-card {
+        padding: 1rem;
+    }
+
+    .rating-options {
+        justify-content: space-around;
+        gap: 0.75rem 0.25rem;
+    }
+
+    .rating-option label {
+        font-size: 1rem;
+    }
+}
