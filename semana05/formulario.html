@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Avalie um produto e compartilhe sua experiência.">
+    <meta name="author" content="Aleksandro Ribeiro Monteiro">
+    <title>Avaliação de Produto | WDD 131</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="script/formulario.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Avaliação de Produto</h1>
+        <p>Conte para nós como foi sua experiência.</p>
+    </header>
+
+    <main>
+        <form action="avaliacao.html" method="get">
+            <div class="form-field">
+                <label for="produto">Nome do Produto</label>
+                <select id="produto" name="produto" required>
+                    <option value="" disabled selected>Selecione um Produto...</option>
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>Classificação Geral</legend>
+                <div class="rating-options">
+                    <div class="rating-option">
+                        <input type="radio" id="classificacao-1" name="classificacao" value="1" required>
+                        <label for="classificacao-1"><span aria-hidden="true">☆</span><span class="visually-hidden">1 estrela</span></label>
+                    </div>
+                    <div class="rating-option">
+                        <input type="radio" id="classificacao-2" name="classificacao" value="2" required>
+                        <label for="classificacao-2"><span aria-hidden="true">☆☆</span><span class="visually-hidden">2 estrelas</span></label>
+                    </div>
+                    <div class="rating-option">
+                        <input type="radio" id="classificacao-3" name="classificacao" value="3" required>
+                        <label for="classificacao-3"><span aria-hidden="true">☆☆☆</span><span class="visually-hidden">3 estrelas</span></label>
+                    </div>
+                    <div class="rating-option">
+                        <input type="radio" id="classificacao-4" name="classificacao" value="4" required>
+                        <label for="classificacao-4"><span aria-hidden="true">☆☆☆☆</span><span class="visually-hidden">4 estrelas</span></label>
+                    </div>
+                    <div class="rating-option">
+                        <input type="radio" id="classificacao-5" name="classificacao" value="5" required>
+                        <label for="classificacao-5"><span aria-hidden="true">☆☆☆☆☆</span><span class="visually-hidden">5 estrelas</span></label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="data-instalacao">Data de Instalação</label>
+                <input type="date" id="data-instalacao" name="data-instalacao" required>
+            </div>
+
+            <fieldset>
+                <legend>Recursos Úteis <span class="hint">(selecione todos os aplicáveis)</span></legend>
+                <div class="checkbox-options">
+                    <div>
+                        <input type="checkbox" id="facil-instalacao" name="recursos" value="facil-instalacao">
+                        <label for="facil-instalacao">Fácil instalação</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="durabilidade" name="recursos" value="durabilidade">
+                        <label for="durabilidade">Durabilidade</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="desempenho" name="recursos" value="desempenho">
+                        <label for="desempenho">Desempenho</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="custo-beneficio" name="recursos" value="custo-beneficio">
+                        <label for="custo-beneficio">Custo-benefício</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="avaliacao-escrita">Avaliação Escrita <span class="hint">(opcional)</span></label>
+                <textarea id="avaliacao-escrita" name="avaliacao-escrita" rows="5"></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="nome-usuario">Nome de Usuário <span class="hint">(opcional)</span></label>
+                <input type="text" id="nome-usuario" name="nome-usuario" autocomplete="name">
+            </div>
+
+            <input class="submit-button" type="submit" value="Enviar Avaliação">
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>
+            <span id="footer-texto1">
+                &copy; <span id="currentyear">2026</span>
+                😎 Aleksandro Ribeiro Monteiro 🤞 Pará, Brasil!
+            </span>
+        </p>
+        <p>Última modificação: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>
