@@ -25,11 +25,15 @@ body {
     line-height: 1.5;
 }
 
-.site-header {
-    padding: 2rem 1rem;
+.site-header,
+.site-footer {
     background: var(--cor-texto);
     color: var(--cor-superficie);
     text-align: center;
+}
+
+.site-header {
+    padding: 2rem 1rem;
 }
 
 .site-header h1 {
@@ -90,11 +94,7 @@ textarea {
     resize: vertical;
 }
 
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-a:focus-visible,
-.submit-button:focus-visible {
+:focus-visible {
     outline: 3px solid var(--cor-foco);
     outline-offset: 2px;
 }
@@ -132,10 +132,6 @@ legend {
     letter-spacing: 0.08em;
 }
 
-.rating-option input {
-    accent-color: var(--cor-destaque);
-}
-
 .checkbox-options {
     display: grid;
     gap: 0.65rem;
@@ -147,10 +143,14 @@ legend {
     gap: 0.55rem;
 }
 
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--cor-destaque);
+}
+
 input[type="checkbox"] {
     width: 1.1rem;
     height: 1.1rem;
-    accent-color: var(--cor-destaque);
 }
 
 .hint {
@@ -205,9 +205,6 @@ input[type="checkbox"] {
 
 .site-footer {
     padding: 1rem;
-    background: var(--cor-texto);
-    color: var(--cor-superficie);
-    text-align: center;
 }
 
 .site-footer p {
