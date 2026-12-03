@@ -160,11 +160,11 @@ function filtrarTemplos(tipo) {
 
   if (tipo === "antigos") {
     listaFiltrada = templos.filter(
-      (templo) => Number(templo.consagracao.slice(0, 4)) < 1950
+      (templo) => Number(templo.consagracao.slice(0, 4)) < 1900
     );
   } else if (tipo === "novos") {
     listaFiltrada = templos.filter(
-      (templo) => Number(templo.consagracao.slice(0, 4)) > 1950
+      (templo) => Number(templo.consagracao.slice(0, 4)) > 2000
     );
   } else if (tipo === "grandes") {
     listaFiltrada = templos.filter((templo) => templo.area > 90000);
