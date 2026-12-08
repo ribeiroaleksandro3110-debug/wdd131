@@ -218,25 +218,11 @@ h3 {
     padding: 80px 7%;
 }
 
-.sobre-resumo {
-    display: grid;
-    grid-template-columns: 0.75fr 1.25fr;
-    align-items: end;
-    gap: 40px;
-    background: var(--cinza-suave);
-}
-
-.sobre-resumo h2,
 .cabecalho-secao h2,
 .chamada-contato h2,
 .informacoes-contato h2,
 .detalhe-servico h2 {
     font-size: clamp(2rem, 4vw, 3.6rem);
-}
-
-.sobre-resumo > p {
-    max-width: 720px;
-    font-size: 1.08rem;
 }
 
 .previa-servicos {
@@ -724,7 +710,6 @@ h3 {
         min-height: 390px;
     }
 
-    .sobre-resumo,
     .pagina-contato {
         grid-template-columns: 1fr;
     }
@@ -795,10 +780,6 @@ h3 {
 
     .secao {
         padding: 58px 5%;
-    }
-
-    .sobre-resumo {
-        gap: 20px;
     }
 
     .grade-portifolio {
