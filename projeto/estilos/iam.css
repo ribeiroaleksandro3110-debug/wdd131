@@ -159,7 +159,8 @@ h3 {
     overflow: hidden;
     place-items: center;
     background:
-        radial-gradient(circle at 50% 110%, rgba(255, 215, 0, 0.85), transparent 24%),
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("../imagens/hero-evento.jpg") center / cover no-repeat,
         linear-gradient(135deg, #25282d 0%, #050505 58%, #17191d 100%);
 }
 
@@ -309,6 +310,14 @@ h3 {
     background:
         linear-gradient(135deg, transparent 35%, rgba(255, 215, 0, 0.16)),
         linear-gradient(160deg, #5c6066, #17191c 55%, #080808);
+}
+
+.portfolio-item img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .portfolio-large {
