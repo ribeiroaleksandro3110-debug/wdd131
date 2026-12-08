@@ -49,3 +49,16 @@ if (contactForm) {
         contactForm.reset();
     });
 }
+
+// Portfólio: toque/click vira o card (no celular não há hover)
+document.querySelectorAll('.portfolio-item').forEach(function (card) {
+    card.addEventListener('click', function () {
+        card.classList.toggle('flipped');
+    });
+    card.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            card.classList.toggle('flipped');
+        }
+    });
+});
