@@ -119,3 +119,75 @@ document.querySelectorAll('.item-portifolio').forEach(function (cartao) {
         }
     });
 });
+
+// Botão voltar ao topo
+const botaoTopo = document.querySelector("#botao-topo");
+function controlarBotaoTopo() {
+    if (!botaoTopo) {
+        return;
+    }
+    if (window.scrollY > 400) {
+        botaoTopo.classList.add("visivel");
+    } else {
+        botaoTopo.classList.remove("visivel");
+    }
+}
+function voltarAoTopo() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+if (botaoTopo) {
+    botaoTopo.addEventListener("click", voltarAoTopo);
+}
+window.addEventListener("scroll", controlarBotaoTopo, { passive: true });
+
+// Lightbox do portfólio: clique na foto abre a foto ampliada
+const lightbox = document.querySelector("#lightbox");
+const lightboxImagem = document.querySelector("#lightbox-imagem");
+const lightboxLegenda = document.querySelector("#lightbox-legenda");
+const botaoFecharLightbox = document.querySelector("#lightbox-fechar");
+
+function abrirLightbox(imagem) {
+    if (!lightbox || !lightboxImagem) {
+        return;
+    }
+    lightboxImagem.src = imagem.src;
+    lightboxImagem.alt = imagem.alt;
+    if (lightboxLegenda) {
+        lightboxLegenda.textContent = imagem.alt;
+    }
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (botaoFecharLightbox) {
+        botaoFecharLightbox.focus();
+    }
+}
+
+function fecharLightbox() {
+    if (!lightbox) {
+        return;
+    }
+    lightbox.hidden = true;
+    document.body.style.overflow = "";
+}
+
+if (lightbox) {
+    document.querySelectorAll(".frente-portifolio img").forEach((imagem) => {
+        imagem.addEventListener("click", (evento) => {
+            evento.stopPropagation();
+            abrirLightbox(imagem);
+        });
+    });
+    if (botaoFecharLightbox) {
+        botaoFecharLightbox.addEventListener("click", fecharLightbox);
+    }
+    lightbox.addEventListener("click", (evento) => {
+        if (evento.target === lightbox) {
+            fecharLightbox();
+        }
+    });
+    document.addEventListener("keydown", (evento) => {
+        if (evento.key === "Escape" && !lightbox.hidden) {
+            fecharLightbox();
+        }
+    });
+}
