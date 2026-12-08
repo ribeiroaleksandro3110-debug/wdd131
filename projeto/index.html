@@ -12,14 +12,14 @@
     <script src="scripts/iam.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <a class="brand" href="index.html" aria-label="I AM Events Group - página inicial">
+    <header class="cabecalho-site">
+        <a class="marca" href="index.html" aria-label="I AM Events Group - página inicial">
             <img src="imagens/logo-iam-transparente.png" alt="I AM Events Group">
         </a>
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
-        <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
-            <a class="active" href="index.html">Início</a>
-            <a href="#portfolio">Portfólio</a>
+        <button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+        <nav class="navegacao-principal" id="menu-principal" aria-label="Navegação principal">
+            <a class="ativo" href="index.html">Início</a>
+            <a href="#portifolio">Portfólio</a>
             <a href="sobre.html">Sobre</a>
             <a href="servicos.html">Serviços</a>
             <a href="contato.html">Contato</a>
@@ -27,80 +27,80 @@
     </header>
 
     <main>
-        <section class="hero" aria-labelledby="titulo-principal">
-            <div class="hero-content">
-                <p class="eyebrow">Planejamento &amp; produção</p>
+        <section class="destaque" aria-labelledby="titulo-principal">
+            <div class="conteudo-destaque">
+                <p class="etiqueta">Planejamento &amp; produção</p>
                 <h1 id="titulo-principal">Excelência em cada detalhe</h1>
                 <p>Eventos inesquecíveis com organização, tecnologia, sonorização e iluminação profissional.</p>
-                <a class="gold-button" href="contato.html">Solicitar orçamento</a>
+                <a class="botao-dourado" href="contato.html">Solicitar orçamento</a>
             </div>
-            <div class="hero-visual" role="img" aria-label="Estrutura profissional de evento">
-                <div class="light-beam beam-left"></div>
-                <div class="light-beam beam-right"></div>
+            <div class="visual-destaque" role="img" aria-label="Estrutura profissional de evento">
+                <div class="feixe-luz feixe-esquerdo"></div>
+                <div class="feixe-luz feixe-direito"></div>
                 <span>I AM</span>
             </div>
         </section>
 
 
-        <section class="services-preview section" aria-labelledby="servicos-titulo">
-            <div class="section-heading">
-                <p class="eyebrow">Conheça nossas soluções</p>
+        <section class="previa-servicos secao" aria-labelledby="servicos-titulo">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">Conheça nossas soluções</p>
                 <h2 id="servicos-titulo">Serviços</h2>
             </div>
-            <div class="card-grid">
-                <article class="service-card">
-                    <span class="card-number">01</span>
+            <div class="grade-cartoes">
+                <article class="cartao-servico">
+                    <span class="numero-cartao">01</span>
                     <h3>I AM SOM</h3>
                     <p>Som equilibrado, claro e adequado ao tamanho e ao formato do seu evento.</p>
                 </article>
-                <article class="service-card">
-                    <span class="card-number">02</span>
+                <article class="cartao-servico">
+                    <span class="numero-cartao">02</span>
                     <h3>I AM LUZ</h3>
                     <p>Ambientes marcantes com cenografia luminosa, efeitos e operação técnica.</p>
                 </article>
-                <article class="service-card">
-                    <span class="card-number">03</span>
+                <article class="cartao-servico">
+                    <span class="numero-cartao">03</span>
                     <h3>I AM LED</h3>
                     <p>Painéis de LED, projeção, microfones e suporte completo para apresentações.</p>
                 </article>
             </div>
-            <a class="text-link" href="servicos.html">Ver todos os serviços →</a>
+            <a class="link-texto" href="servicos.html">Ver todos os serviços →</a>
         </section>
 
-        <section class="portfolio section" id="portfolio" aria-labelledby="portfolio-titulo">
-            <div class="section-heading">
-                <p class="eyebrow">Portfólio demonstrativo</p>
-                <h2 id="portfolio-titulo">Estrutura &amp; experiências</h2>
+        <section class="portifolio secao" id="portifolio" aria-labelledby="titulo-portifolio">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">Portfólio demonstrativo</p>
+                <h2 id="titulo-portifolio">Estrutura &amp; experiências</h2>
             </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-item portfolio-large" tabindex="0"><div class="portfolio-flip"><div class="portfolio-face portfolio-front"><img src="imagens/portfolio-conferencias.jpg" alt="Auditório lotado durante uma conferência"><span>Conferências</span></div><div class="portfolio-face portfolio-back"><h3>Conferências</h3><p>Palcos que dão voz a grandes ideias. Auditórios lotados, som cristalino, LED de alta definição e iluminação cênica — do credenciamento à última palestra, cada detalhe sob controle.</p></div></div></div>
-                <div class="portfolio-item" tabindex="0"><div class="portfolio-flip"><div class="portfolio-face portfolio-front"><img src="imagens/portfolio-shows.jpg" alt="Banda se apresentando em palco iluminado durante um show"><span>Shows</span></div><div class="portfolio-face portfolio-back"><h3>Shows</h3><p>Produção de shows nacionais com excelência. Atendemos artistas diversos com som, luz e LED sincronizados, para o público viver cada segundo do espetáculo.</p></div></div></div>
-                <div class="portfolio-item" tabindex="0"><div class="portfolio-flip"><div class="portfolio-face portfolio-front"><img src="imagens/portfolio-corporativo.jpg" alt="Painel de LED em evento corporativo do Governo do Pará"><span>Corporativo</span></div><div class="portfolio-face portfolio-back"><h3>Corporativo</h3><p>Eventos corporativos com imagem impecável. Inaugurações, lançamentos e convenções com estrutura profissional que valoriza a marca da sua empresa em cada detalhe.</p></div></div></div>
-                <div class="portfolio-item portfolio-wide" tabindex="0"><div class="portfolio-flip"><div class="portfolio-face portfolio-front"><img src="imagens/portfolio-led.jpg" alt="Painel de LED com a marca Aleksandro T.I"><span>Soluções LED</span></div><div class="portfolio-face portfolio-back"><h3>Soluções LED</h3><p>LED que transforma qualquer espaço em espetáculo. Painéis de alta resolução, projeções mapeadas e telas gigantes sob medida para o seu evento.</p></div></div></div>
+            <div class="grade-portifolio">
+                <div class="item-portifolio item-portifolio-grande" tabindex="0"><div class="virar-portifolio"><div class="face-portifolio frente-portifolio"><img src="imagens/portfolio-conferencias.jpg" alt="Auditório lotado durante uma conferência"><span>Conferências</span></div><div class="face-portifolio verso-portifolio"><h3>Conferências</h3><p>Palcos que dão voz a grandes ideias. Auditórios lotados, som cristalino, LED de alta definição e iluminação cênica — do credenciamento à última palestra, cada detalhe sob controle.</p></div></div></div>
+                <div class="item-portifolio" tabindex="0"><div class="virar-portifolio"><div class="face-portifolio frente-portifolio"><img src="imagens/portfolio-shows.jpg" alt="Banda se apresentando em palco iluminado durante um show"><span>Shows</span></div><div class="face-portifolio verso-portifolio"><h3>Shows</h3><p>Produção de shows nacionais com excelência. Atendemos artistas diversos com som, luz e LED sincronizados, para o público viver cada segundo do espetáculo.</p></div></div></div>
+                <div class="item-portifolio" tabindex="0"><div class="virar-portifolio"><div class="face-portifolio frente-portifolio"><img src="imagens/portfolio-corporativo.jpg" alt="Painel de LED em evento corporativo do Governo do Pará"><span>Corporativo</span></div><div class="face-portifolio verso-portifolio"><h3>Corporativo</h3><p>Eventos corporativos com imagem impecável. Inaugurações, lançamentos e convenções com estrutura profissional que valoriza a marca da sua empresa em cada detalhe.</p></div></div></div>
+                <div class="item-portifolio item-portifolio-largo" tabindex="0"><div class="virar-portifolio"><div class="face-portifolio frente-portifolio"><img src="imagens/portfolio-led.jpg" alt="Painel de LED com a marca Aleksandro T.I"><span>Soluções LED</span></div><div class="face-portifolio verso-portifolio"><h3>Soluções LED</h3><p>LED que transforma qualquer espaço em espetáculo. Painéis de alta resolução, projeções mapeadas e telas gigantes sob medida para o seu evento.</p></div></div></div>
             </div>
         </section>
 
-        <section class="instagram section" id="instagram" aria-labelledby="instagram-titulo">
-            <div class="section-heading">
-                <p class="eyebrow">Bastidores</p>
+        <section class="instagram secao" id="instagram" aria-labelledby="instagram-titulo">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">Bastidores</p>
                 <h2 id="instagram-titulo">Direto do nosso Instagram</h2>
             </div>
-            <div class="card-grid instagram-grid">
-                <article class="instagram-card">
+            <div class="grade-cartoes grade-instagram">
+                <article class="cartao-instagram">
                     <a href="https://www.instagram.com/p/DDj0v75pSV8/" target="_blank" rel="noopener">
                         <img src="imagens/bastidores-minurvi-2024.jpg" alt="Credenciamento e bilíngue — MINURVI 2024">
                         <h3>Credenciamento e bilíngue — MINURVI 2024</h3>
                         <p>14/12/2024 — Imagem</p>
                     </a>
                 </article>
-                <article class="instagram-card">
+                <article class="cartao-instagram">
                     <a href="https://www.instagram.com/reel/DUTonMMiZSI/" target="_blank" rel="noopener">
                         <img src="imagens/bastidores-painel-50m.jpg" alt="Projeto da semana com mais de 50 m² de painel de LED">
                         <h3>Projeto da semana: mais de 50 m² de painel de LED</h3>
                         <p>03/02/2026 — Reels</p>
                     </a>
                 </article>
-                <article class="instagram-card">
+                <article class="cartao-instagram">
                     <a href="https://www.instagram.com/reel/DQysSVhEWks/" target="_blank" rel="noopener">
                         <img src="imagens/bastidores-cop30.jpg" alt="Projeções mapeadas no evento COP30">
                         <h3>Projeções mapeadas — COP30</h3>
@@ -108,29 +108,29 @@
                     </a>
                 </article>
             </div>
-            <a class="text-link" href="https://www.instagram.com/aleksandrot.i/" target="_blank" rel="noopener">Ver mais no Instagram →</a>
+            <a class="link-texto" href="https://www.instagram.com/aleksandrot.i/" target="_blank" rel="noopener">Ver mais no Instagram →</a>
             <a href="https://wa.me/5591980355828" target="_blank" rel="noopener">WhatsApp</a>
         </section>
 
-        <section class="contact-call section">
+        <section class="chamada-contato secao">
             <div>
-                <p class="eyebrow">Vamos planejar juntos</p>
+                <p class="etiqueta">Vamos planejar juntos</p>
                 <h2>Seu próximo evento começa aqui.</h2>
             </div>
-            <a class="gold-button" href="contato.html">Solicitar orçamento</a>
+            <a class="botao-dourado" href="contato.html">Solicitar orçamento</a>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <a class="footer-brand" href="index.html" aria-label="I AM Events Group">
+    <footer class="rodape-site">
+        <a class="marca-rodape" href="index.html" aria-label="I AM Events Group">
             <img src="imagens/logo-iam-banner.png" alt="I AM Events Group">
         </a>
-        <div class="footer-contato">
+        <div class="contato-rodape">
             <p>Belém, Pará, Brasil</p>
             <p><a href="mailto:contato@iameventsgroup.com.br">contato@iameventsgroup.com.br</a></p>
             <p>&copy; 2026 Aleksandro R M <span aria-hidden="true">😎🤞</span></p>
         </div>
-        <nav class="social-links" aria-label="Redes sociais">
+        <nav class="redes-sociais" aria-label="Redes sociais">
             <a href="https://www.instagram.com/aleksandrot.i/" target="_blank" rel="noopener" aria-label="Instagram"><img src="imagens/instagram.svg" alt="Instagram"></a>
             <a href="https://wa.me/5591980355828" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="imagens/whatsapp.svg" alt="WhatsApp"></a>
             <a href="https://www.youtube.com/@aleksandro_zero" target="_blank" rel="noopener" aria-label="YouTube"><img src="imagens/youtube.svg" alt="YouTube"></a>

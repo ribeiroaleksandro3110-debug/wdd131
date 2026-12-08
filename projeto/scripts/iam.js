@@ -1,64 +1,64 @@
-const menuButton = document.querySelector(".menu-button");
-const mainNav = document.querySelector(".main-nav");
-const siteHeader = document.querySelector(".site-header");
+const botaoMenu = document.querySelector(".botao-menu");
+const navegacaoPrincipal = document.querySelector(".navegacao-principal");
+const cabecalhoSite = document.querySelector(".cabecalho-site");
 
 function fecharMenu() {
-    if (!mainNav || !menuButton) {
+    if (!navegacaoPrincipal || !botaoMenu) {
         return;
     }
-    mainNav.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
-    menuButton.textContent = "Menu";
+    navegacaoPrincipal.classList.remove("aberto");
+    botaoMenu.setAttribute("aria-expanded", "false");
+    botaoMenu.textContent = "Menu";
 }
 
-if (menuButton && mainNav) {
-    menuButton.addEventListener("click", (event) => {
-        event.stopPropagation();
-        const isOpen = mainNav.classList.toggle("open");
-        menuButton.setAttribute("aria-expanded", String(isOpen));
-        menuButton.textContent = isOpen ? "Fechar" : "Menu";
+if (botaoMenu && navegacaoPrincipal) {
+    botaoMenu.addEventListener("click", (evento) => {
+        evento.stopPropagation();
+        const estaAberto = navegacaoPrincipal.classList.toggle("aberto");
+        botaoMenu.setAttribute("aria-expanded", String(estaAberto));
+        botaoMenu.textContent = estaAberto ? "Fechar" : "Menu";
     });
 
-    mainNav.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", fecharMenu);
+    navegacaoPrincipal.querySelectorAll("a").forEach((enlace) => {
+        enlace.addEventListener("click", fecharMenu);
     });
 
     // Fecha o menu cascata ao clicar fora dele (mobile)
-    document.addEventListener("click", (event) => {
-        if (mainNav.classList.contains("open") && siteHeader && !siteHeader.contains(event.target)) {
+    document.addEventListener("click", (evento) => {
+        if (navegacaoPrincipal.classList.contains("aberto") && cabecalhoSite && !cabecalhoSite.contains(evento.target)) {
             fecharMenu();
         }
     });
 
     // Fecha o menu cascata com a tecla Escape
-    document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") {
+    document.addEventListener("keydown", (evento) => {
+        if (evento.key === "Escape") {
             fecharMenu();
         }
     });
 }
 
-const contactForm = document.querySelector("#form-contato");
-if (contactForm) {
-    contactForm.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const status = document.querySelector("#form-status");
-        if (status) {
-            status.textContent = "Mensagem preparada! Em breve entraremos em contato.";
+const formularioContato = document.querySelector("#form-contato");
+if (formularioContato) {
+    formularioContato.addEventListener("submit", (evento) => {
+        evento.preventDefault();
+        const statusFormulario = document.querySelector("#status-formulario");
+        if (statusFormulario) {
+            statusFormulario.textContent = "Mensagem preparada! Em breve entraremos em contato.";
         }
-        contactForm.reset();
+        formularioContato.reset();
     });
 }
 
-// Portfólio: toque/click vira o card (no celular não há hover)
-document.querySelectorAll('.portfolio-item').forEach(function (card) {
-    card.addEventListener('click', function () {
-        card.classList.toggle('flipped');
+// Portfólio: toque ou clique vira o cartão (no celular não há passagem do mouse)
+document.querySelectorAll('.item-portifolio').forEach(function (cartao) {
+    cartao.addEventListener('click', function () {
+        cartao.classList.toggle('virado');
     });
-    card.addEventListener('keydown', function (event) {
-        if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault();
-            card.classList.toggle('flipped');
+    cartao.addEventListener('keydown', function (evento) {
+        if (evento.key === 'Enter' || evento.key === ' ') {
+            evento.preventDefault();
+            cartao.classList.toggle('virado');
         }
     });
 });
