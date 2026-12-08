@@ -882,3 +882,52 @@ h3 {
     height: 1.25rem;
     display: block;
 }
+
+/* Página Sobre */
+.sobre-hero {
+    padding: 64px 20px 48px;
+    text-align: center;
+    background:
+        linear-gradient(180deg, rgba(0,0,0,0.85), rgba(0,0,0,0.55)),
+        linear-gradient(135deg, #3e4146, #111);
+    color: var(--white);
+}
+.sobre-hero img {
+    width: min(420px, 80%);
+    margin-bottom: 24px;
+}
+.sobre-hero h1 {
+    margin-bottom: 8px;
+}
+.sobre-tagline {
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.sobre-conteudo {
+    max-width: 820px;
+    margin: 0 auto;
+}
+.sobre-conteudo h2 {
+    margin: 36px 0 12px;
+}
+.sobre-conteudo p {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+.sobre-conteudo ul {
+    margin: 12px 0 12px 20px;
+    line-height: 1.7;
+}
+.sobre-conteudo li {
+    margin-bottom: 8px;
+}
+.sobre-fechamento {
+    margin-top: 36px;
+    color: var(--gold);
+    font-family: var(--heading-font);
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: center;
+}
