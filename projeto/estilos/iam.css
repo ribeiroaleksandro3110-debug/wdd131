@@ -477,16 +477,32 @@ h3 {
     border: 1px solid #dedede;
 }
 
-.service-icon {
-    display: grid;
-    width: 130px;
-    height: 130px;
-    place-items: center;
-    background: var(--black);
+.service-image {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+.service-more {
+    margin-top: 12px;
+}
+.service-more summary {
+    cursor: pointer;
     color: var(--gold);
-    font-family: var(--heading-font);
-    font-size: 3rem;
-    font-weight: 800;
+    font-weight: 600;
+    list-style: none;
+}
+.service-more summary::-webkit-details-marker {
+    display: none;
+}
+.service-more summary::after {
+    content: " +";
+}
+.service-more[open] summary::after {
+    content: " −";
+}
+.service-more p {
+    margin-top: 8px;
 }
 
 .service-detail h2 {
@@ -813,7 +829,7 @@ h3 {
         gap: 18px;
     }
 
-    .service-icon {
+    .service-image {
         width: 100px;
         height: 100px;
     }
