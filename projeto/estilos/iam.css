@@ -304,12 +304,55 @@ h3 {
 
 .portfolio-item {
     position: relative;
+    perspective: 1000px;
+    cursor: pointer;
+}
+.portfolio-flip {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;
+}
+.portfolio-item:hover .portfolio-flip,
+.portfolio-item:focus-within .portfolio-flip,
+.portfolio-item.flipped .portfolio-flip {
+    transform: rotateY(180deg);
+}
+.portfolio-face {
+    position: absolute;
+    inset: 0;
     display: grid;
     overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+.portfolio-front {
     place-items: end start;
     background:
         linear-gradient(135deg, transparent 35%, rgba(255, 215, 0, 0.16)),
         linear-gradient(160deg, #5c6066, #17191c 55%, #080808);
+}
+.portfolio-back {
+    place-items: center;
+    align-content: center;
+    gap: 0.5rem;
+    padding: 1.25rem;
+    text-align: center;
+    background: linear-gradient(160deg, #1d2126, #080808 70%);
+    border: 1px solid var(--gold);
+    transform: rotateY(180deg);
+}
+.portfolio-back h3 {
+    color: var(--gold);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+.portfolio-back p {
+    color: var(--white);
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
 
 .portfolio-item img {
@@ -328,7 +371,7 @@ h3 {
     grid-column: span 2;
 }
 
-.portfolio-item::before {
+.portfolio-front::before {
     position: absolute;
     width: 45%;
     aspect-ratio: 1;
