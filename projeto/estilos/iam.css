@@ -542,6 +542,13 @@ h3 {
     font-size: 0.9rem;
 }
 
+.contato-rodape .assinatura-rodape {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
 .contato-rodape a {
     color: var(--prata);
     text-decoration: none;
