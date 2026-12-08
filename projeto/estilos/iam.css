@@ -203,6 +203,21 @@ h3 {
     margin-bottom: 32px;
 }
 
+.grade-cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.link-texto {
+    display: inline-block;
+    margin-top: 26px;
+    border-bottom: 2px solid var(--dourado);
+    font-family: var(--fonte-titulo);
+    font-weight: 800;
+    text-decoration: none;
+}
+
 .portifolio {
     background: var(--preto);
     color: var(--branco);
@@ -642,6 +657,10 @@ h3 {
     }
 
     .pagina-contato {
+        grid-template-columns: 1fr;
+    }
+
+    .grade-cartoes {
         grid-template-columns: 1fr;
     }
 
