@@ -78,6 +78,49 @@ exibirUltimaModificacao();
 const camposObrigatorios = ["nome", "email", "mensagem"];
 const formularioContato = document.querySelector("#form-contato");
 
+// Rascunho do formulário salvo no navegador (localStorage)
+const chaveRascunhoFormulario = "iam-formulario-contato";
+
+function salvarRascunhoFormulario() {
+    if (!formularioContato) {
+        return;
+    }
+    const rascunho = {
+        nome: document.getElementById("nome").value,
+        email: document.getElementById("email").value,
+        tipo: document.getElementById("tipo").value,
+        mensagem: document.getElementById("mensagem").value
+    };
+    localStorage.setItem(chaveRascunhoFormulario, JSON.stringify(rascunho));
+}
+
+function restaurarRascunhoFormulario() {
+    if (!formularioContato) {
+        return;
+    }
+    const salvo = localStorage.getItem(chaveRascunhoFormulario);
+    if (!salvo) {
+        return;
+    }
+    try {
+        const rascunho = JSON.parse(salvo);
+        if (rascunho.nome) {
+            document.getElementById("nome").value = rascunho.nome;
+        }
+        if (rascunho.email) {
+            document.getElementById("email").value = rascunho.email;
+        }
+        if (rascunho.tipo) {
+            document.getElementById("tipo").value = rascunho.tipo;
+        }
+        if (rascunho.mensagem) {
+            document.getElementById("mensagem").value = rascunho.mensagem;
+        }
+    } catch (erro) {
+        localStorage.removeItem(chaveRascunhoFormulario);
+    }
+}
+
 function enviarFormulario(evento) {
     evento.preventDefault();
     const camposVazios = camposObrigatorios.filter((id) => {
@@ -87,7 +130,7 @@ function enviarFormulario(evento) {
     const statusFormulario = document.querySelector("#status-formulario");
     if (camposVazios.length > 0) {
         if (statusFormulario) {
-            statusFormulario.textContent = "Preencha os campos obrigatórios antes de enviar.";
+            statusFormulario.textContent = `Preencha os campos obrigatórios antes de enviar: ${camposVazios.join(", ")}.`;
         }
         return;
     }
@@ -100,11 +143,14 @@ function enviarFormulario(evento) {
     if (statusFormulario) {
         statusFormulario.textContent = `Mensagem de ${dadosMensagem.nome} preparada! Em breve entraremos em contato.`;
     }
+    localStorage.removeItem(chaveRascunhoFormulario);
     formularioContato.reset();
 }
 
 if (formularioContato) {
     formularioContato.addEventListener("submit", enviarFormulario);
+    formularioContato.addEventListener("input", salvarRascunhoFormulario);
+    restaurarRascunhoFormulario();
 }
 
 // Portfólio: toque ou clique vira o cartão (no celular não há passagem do mouse)
