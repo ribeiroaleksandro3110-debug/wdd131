@@ -1081,7 +1081,7 @@ h3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-areas:
         "credenciamento credenciamento video"
-        "show controle controle";
+        "show controle video";
     grid-auto-rows: minmax(220px, auto);
     gap: 20px;
 }
@@ -1114,6 +1114,18 @@ h3 {
     object-fit: cover;
 }
 
+/* O vídeo ocupa as duas linhas: preenche o cartão alto sem cortar demais */
+.grade-bastidores .cartao-instagram.cartao-video {
+    display: flex;
+    flex-direction: column;
+}
+
+.grade-bastidores .cartao-instagram.cartao-video video {
+    flex: 1;
+    min-height: 0;
+    aspect-ratio: auto;
+}
+
 .grade-bastidores .cartao-credenciamento img {
     aspect-ratio: 16 / 9;
 }
@@ -1124,7 +1136,7 @@ h3 {
         grid-template-areas:
             "credenciamento credenciamento"
             "video show"
-            "controle controle";
+            "video controle";
     }
 }
 
@@ -1136,6 +1148,22 @@ h3 {
             "video"
             "show"
             "controle";
+    }
+
+    .grade-bastidores .cartao-instagram.cartao-video video {
+        aspect-ratio: 4 / 5;
+    }
+}
+
+/* Título da galeria em uma linha só */
+.titulo-galeria {
+    font-size: clamp(1.9rem, 5vw, 3.4rem);
+    white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+    .titulo-galeria {
+        white-space: normal;
     }
 }
 
