@@ -1280,6 +1280,10 @@ h3 {
         min-height: 320px;
     }
 
+    .logo-destaque {
+        width: min(80%, 300px);
+    }
+
     .secao {
         padding: 58px 5%;
     }
@@ -1327,8 +1331,9 @@ h3 {
     }
 
     .imagem-servico {
-        width: 100px;
-        height: 100px;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
     }
 
     .formulario-contato {
