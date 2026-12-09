@@ -1116,6 +1116,11 @@ h3 {
     object-fit: cover;
 }
 
+/* Seção temporária de reservas: o link envolve a foto */
+.cartao-reserva a {
+    display: block;
+}
+
 /* Vídeos dos bastidores */
 .titulo-videos {
     margin-top: 48px;
