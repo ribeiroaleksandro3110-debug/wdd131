@@ -1101,7 +1101,7 @@ h3 {
 }
 
 .grade-bastidores {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -1116,12 +1116,7 @@ h3 {
     object-fit: cover;
 }
 
-/* Foto do show usa a parte de baixo da imagem */
-.grade-bastidores .cartao-show img {
-    object-position: center bottom;
-}
-
-/* Vídeos dos bastidores: orquestra e show lado a lado */
+/* Vídeos dos bastidores */
 .titulo-videos {
     margin-top: 48px;
     font-family: var(--fonte-titulo);
@@ -1129,7 +1124,8 @@ h3 {
 }
 
 .grade-videos {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 560px);
+    justify-content: center;
     gap: 20px;
 }
 
@@ -1143,30 +1139,10 @@ h3 {
     .grade-bastidores {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    .grade-bastidores .cartao-controle {
-        grid-column: span 2;
-    }
-
-    .grade-bastidores .cartao-controle img {
-        aspect-ratio: 16 / 9;
-    }
 }
 
 @media (max-width: 600px) {
     .grade-bastidores {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .grade-bastidores .cartao-controle {
-        grid-column: auto;
-    }
-
-    .grade-bastidores .cartao-controle img {
-        aspect-ratio: 4 / 3;
-    }
-
-    .grade-videos {
         grid-template-columns: minmax(0, 1fr);
     }
 }
@@ -1175,6 +1151,8 @@ h3 {
 .titulo-galeria {
     font-size: clamp(1.9rem, 5vw, 3.4rem);
     white-space: nowrap;
+    text-align: center;
+    margin-inline: auto;
 }
 
 @media (max-width: 400px) {
