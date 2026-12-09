@@ -1,19 +1,17 @@
-/* 1. Compartilhado */
-
-:root {
-    --preto: #000000;
-    --branco: #ffffff;
-    --dourado: #ffd700;
-    --prata: #c9cdd3;
-    --transparente: transparent;
-    --fonte-texto: "Poppins", Arial, sans-serif;
-    --fonte-titulo: "Montserrat", Arial, sans-serif;
-}
-
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+
+:root {
+    --fonte-titulo: "Montserrat", Arial, sans-serif;
+    --fonte-texto: "Poppins", Arial, sans-serif;
+    --transparente: transparent;
+    --prata: #c9cdd3;
+    --dourado: #ffd700;
+    --branco: #ffffff;
+    --preto: #000000;
 }
 
 html {
