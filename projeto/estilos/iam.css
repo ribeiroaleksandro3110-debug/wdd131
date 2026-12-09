@@ -1102,10 +1102,6 @@ h3 {
 
 .grade-bastidores {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-areas:
-        "credenciamento show video"
-        "controle controle video";
-    grid-auto-rows: minmax(220px, auto);
     gap: 20px;
 }
 
@@ -1115,42 +1111,9 @@ h3 {
     box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
 }
 
-.grade-bastidores .cartao-video {
-    grid-area: video;
-}
-
-.grade-bastidores .cartao-show {
-    grid-area: show;
-}
-
-.grade-bastidores .cartao-controle {
-    grid-area: controle;
-}
-
-.grade-bastidores .cartao-credenciamento {
-    grid-area: credenciamento;
-}
-
-.grade-bastidores .cartao-instagram img,
-.grade-bastidores .cartao-instagram video {
+.grade-bastidores .cartao-instagram img {
     aspect-ratio: 4 / 3;
     object-fit: cover;
-}
-
-/* O vídeo ocupa as duas linhas: preenche o cartão alto sem cortar demais */
-.grade-bastidores .cartao-instagram.cartao-video {
-    display: flex;
-    flex-direction: column;
-}
-
-.grade-bastidores .cartao-instagram.cartao-video video {
-    flex: 1;
-    min-height: 0;
-    aspect-ratio: auto;
-}
-
-.grade-bastidores .cartao-controle img {
-    aspect-ratio: 16 / 9;
 }
 
 /* Foto do show usa a parte de baixo da imagem */
@@ -1158,28 +1121,53 @@ h3 {
     object-position: center bottom;
 }
 
+/* Vídeos dos bastidores: orquestra e show lado a lado */
+.titulo-videos {
+    margin-top: 48px;
+    font-family: var(--fonte-titulo);
+    font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+}
+
+.grade-videos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.grade-videos .cartao-instagram {
+    border-top-width: 4px;
+    border-radius: 6px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
 @media (max-width: 900px) {
     .grade-bastidores {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-areas:
-            "credenciamento video"
-            "show video"
-            "controle controle";
+    }
+
+    .grade-bastidores .cartao-controle {
+        grid-column: span 2;
+    }
+
+    .grade-bastidores .cartao-controle img {
+        aspect-ratio: 16 / 9;
     }
 }
 
 @media (max-width: 600px) {
     .grade-bastidores {
         grid-template-columns: minmax(0, 1fr);
-        grid-template-areas:
-            "credenciamento"
-            "video"
-            "show"
-            "controle";
     }
 
-    .grade-bastidores .cartao-instagram.cartao-video video {
-        aspect-ratio: 4 / 5;
+    .grade-bastidores .cartao-controle {
+        grid-column: auto;
+    }
+
+    .grade-bastidores .cartao-controle img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .grade-videos {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
 
