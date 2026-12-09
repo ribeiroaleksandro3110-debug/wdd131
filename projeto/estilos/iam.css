@@ -936,7 +936,7 @@ h3 {
     transform: rotateY(180deg);
 }
 
-.verso-portifolio h3 {
+.verso-portifolio h2 {
     color: var(--dourado);
     font-size: 1rem;
     text-transform: uppercase;
