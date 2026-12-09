@@ -98,6 +98,26 @@ a {
     background: var(--branco);
 }
 
+.apresentacao-marca {
+    border-top: 5px solid var(--dourado);
+    background: linear-gradient(120deg, #e5e7ea, #bfc3c9 52%, #d9dce0);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.apresentacao-marca h2 {
+    max-width: 760px;
+    margin-bottom: 16px;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.apresentacao-marca > p:not(.etiqueta) {
+    max-width: 960px;
+    margin-bottom: 20px;
+    color: #25282d;
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
 .conteudo-destaque {
     display: flex;
     flex-direction: column;
