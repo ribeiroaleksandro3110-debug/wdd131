@@ -373,6 +373,14 @@ h3 {
     object-position: top;
 }
 
+.cartao-instagram video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: top;
+}
+
 .cartao-instagram h3 {
     padding: 16px 18px 4px;
     font-size: 1.05rem;
@@ -954,6 +962,68 @@ h3 {
 
 .bloco-sobre:hover .imagem-bloco img {
     transform: scale(1.04);
+}
+
+/* Logo animada em loop nos blocos da Sobre (fundo escuro para o brilho dourado) */
+.imagem-bloco-escuro {
+    display: grid;
+    place-items: center;
+    min-height: 280px;
+    background: linear-gradient(160deg, #1d2126, #080808 70%);
+    box-shadow: 10px 10px 0 var(--dourado);
+}
+
+.imagem-bloco-escuro img.logo-animada {
+    width: min(300px, 80%);
+    aspect-ratio: auto;
+    object-fit: contain;
+    animation: brilho-logo 3.2s ease-in-out infinite;
+}
+
+@keyframes brilho-logo {
+    0%, 100% {
+        opacity: 0.85;
+        transform: scale(1);
+        filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.3));
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 24px rgba(255, 215, 0, 0.7));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .imagem-bloco-escuro img.logo-animada {
+        animation: none;
+    }
+}
+
+/* Cards estáticos do portfólio no Index (a galeria completa fica em portifolio.html) */
+.item-portifolio-simples {
+    position: relative;
+    overflow: hidden;
+}
+
+.item-portifolio-simples img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-portifolio-simples figcaption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    margin: 20px;
+    padding: 7px 10px;
+    background: var(--dourado);
+    color: var(--preto);
+    font-family: var(--fonte-titulo);
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
 }
 
 .texto-bloco {
