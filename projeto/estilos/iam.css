@@ -238,12 +238,14 @@ h3 {
     text-decoration: none;
 }
 
-.portifolio {
+.portifolio,
+.portifolio-home {
     background: var(--preto);
     color: var(--branco);
 }
 
-.portifolio .etiqueta {
+.portifolio .etiqueta,
+.portifolio-home .etiqueta {
     color: var(--prata);
 }
 
@@ -464,7 +466,7 @@ h3 {
     margin-bottom: 8px;
 }
 
-.faixa-contato {
+.contato {
     background:
         linear-gradient(90deg, rgba(0,0,0,0.96), rgba(0,0,0,0.62)),
         linear-gradient(135deg, #3e4146, #111);
@@ -1041,34 +1043,34 @@ h3 {
     text-transform: uppercase;
 }
 
-.portifolio-inicial .grade-portifolio {
+.portifolio-home .grade-portifolio {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     grid-auto-rows: 180px;
 }
 
-.portifolio-inicial .item-portifolio-simples {
+.portifolio-home .item-portifolio-simples {
     grid-column: auto;
     grid-row: auto;
 }
 
-.portifolio-inicial .item-portifolio-simples figcaption {
+.portifolio-home .item-portifolio-simples figcaption {
     margin: 12px;
 }
 
 @media (max-width: 900px) {
-    .portifolio-inicial .grade-portifolio {
+    .portifolio-home .grade-portifolio {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: 190px;
     }
 }
 
 @media (max-width: 600px) {
-    .portifolio-inicial .grade-portifolio {
+    .portifolio-home .grade-portifolio {
         grid-auto-rows: 160px;
         gap: 10px;
     }
 
-    .portifolio-inicial .item-portifolio-simples figcaption {
+    .portifolio-home .item-portifolio-simples figcaption {
         margin: 8px;
         padding: 6px 8px;
         font-size: 0.72rem;
@@ -1121,6 +1123,16 @@ h3 {
     box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
 }
 
+.grade-videos .cartao-video-paisagem video {
+    aspect-ratio: 16 / 9;
+    object-position: center;
+}
+
+.grade-videos .cartao-video-retrato video {
+    aspect-ratio: 9 / 16;
+    object-position: center;
+}
+
 @media (max-width: 900px) {
     .grade-bastidores {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1137,12 +1149,14 @@ h3 {
     }
 }
 
-/* Título da galeria em uma linha só */
-.titulo-galeria {
-    font-size: clamp(1.9rem, 5vw, 3.4rem);
-    white-space: nowrap;
+.portifolio .cabecalho-secao {
     text-align: center;
-    margin-inline: auto;
+}
+
+.portifolio .titulo-galeria {
+    font-size: clamp(2.6rem, 5vw, 3rem);
+    white-space: nowrap;
+    margin: 0;
 }
 
 @media (max-width: 400px) {
