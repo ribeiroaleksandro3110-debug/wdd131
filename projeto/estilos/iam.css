@@ -960,6 +960,12 @@ h3 {
     transition: transform 0.45s ease;
 }
 
+/* Logotipo emoldurado sem corte (ex.: logo da COP30 no bloco Nossa história) */
+.imagem-bloco img.logo-conter {
+    object-fit: contain;
+    background: var(--branco);
+}
+
 .bloco-sobre:hover .imagem-bloco img {
     transform: scale(1.04);
 }
