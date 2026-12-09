@@ -388,7 +388,7 @@ h3 {
     border: none;
     border-radius: 50%;
     background: var(--dourado);
-    color: var(--prata);
+    color: var(--preto);
     cursor: pointer;
     opacity: 0;
     pointer-events: none;
@@ -759,7 +759,7 @@ h3 {
 }
 
 .leia-mais summary::after {
-    color: var(--dourado);
+    color: var(--preto);
     content: "+";
     font-size: 1.2rem;
     line-height: 1;
@@ -836,7 +836,7 @@ h3 {
 
 .sobre-fechamento {
     margin-top: 36px;
-    color: var(--dourado);
+    color: var(--preto);
     font-family: var(--fonte-titulo);
     font-size: 1.15rem;
     font-weight: 700;
