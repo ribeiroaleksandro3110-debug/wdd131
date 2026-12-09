@@ -423,31 +423,30 @@ h3 {
     color: var(--dourado);
 }
 
-/* Hero da página Serviços: texto + vídeo de show em meia tela */
-.faixa-servicos {
+/* Hero da página Serviços: texto + vídeo de show em meia tela, sem moldura */
+.faixa-pagina.faixa-servicos {
     display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 48px;
-    padding-top: 48px;
-    padding-bottom: 48px;
+    grid-template-columns: 1fr 1fr;
+    min-height: 480px;
+    padding: 0;
+}
+
+.faixa-servicos > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 8%;
 }
 
 .faixa-servicos h1 {
     font-size: clamp(2.2rem, 4vw, 3.4rem);
 }
 
-.faixa-servicos .botao-dourado {
-    margin-top: 24px;
-}
-
 .video-servicos {
-    width: 260px;
-    aspect-ratio: 9 / 16;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
-    border: 2px solid var(--dourado);
-    border-radius: 12px;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
 .lista-servicos {
@@ -470,28 +469,6 @@ h3 {
     height: 180px;
     object-fit: cover;
 }
-.mais-servico {
-    margin-top: 12px;
-}
-.mais-servico summary {
-    cursor: pointer;
-    color: var(--dourado);
-    font-weight: 600;
-    list-style: none;
-}
-.mais-servico summary::-webkit-details-marker {
-    display: none;
-}
-.mais-servico summary::after {
-    content: " +";
-}
-.mais-servico[open] summary::after {
-    content: " −";
-}
-.mais-servico p {
-    margin-top: 8px;
-}
-
 .detalhe-servico h2 {
     margin-bottom: 8px;
 }
@@ -814,13 +791,21 @@ h3 {
 
     .faixa-servicos {
         grid-template-columns: 1fr;
-        justify-items: center;
-        gap: 32px;
+        min-height: 0;
         text-align: center;
+    }
+
+    .faixa-servicos > div {
+        align-items: center;
+        padding: 48px 6% 32px;
     }
 
     .faixa-servicos h1 {
         font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+
+    .video-servicos {
+        aspect-ratio: 16 / 9;
     }
 
     .detalhe-servico {
@@ -1118,8 +1103,8 @@ h3 {
 .grade-bastidores {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-areas:
-        "credenciamento credenciamento video"
-        "show controle video";
+        "credenciamento show video"
+        "controle controle video";
     grid-auto-rows: minmax(220px, auto);
     gap: 20px;
 }
@@ -1164,17 +1149,22 @@ h3 {
     aspect-ratio: auto;
 }
 
-.grade-bastidores .cartao-credenciamento img {
+.grade-bastidores .cartao-controle img {
     aspect-ratio: 16 / 9;
+}
+
+/* Foto do show usa a parte de baixo da imagem */
+.grade-bastidores .cartao-show img {
+    object-position: center bottom;
 }
 
 @media (max-width: 900px) {
     .grade-bastidores {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-template-areas:
-            "credenciamento credenciamento"
-            "video show"
-            "video controle";
+            "credenciamento video"
+            "show video"
+            "controle controle";
     }
 }
 
