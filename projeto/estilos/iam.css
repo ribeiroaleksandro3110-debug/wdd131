@@ -1032,6 +1032,40 @@ h3 {
     text-transform: uppercase;
 }
 
+.portifolio-inicial .grade-portifolio {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 180px;
+}
+
+.portifolio-inicial .item-portifolio-simples {
+    grid-column: auto;
+    grid-row: auto;
+}
+
+.portifolio-inicial .item-portifolio-simples figcaption {
+    margin: 12px;
+}
+
+@media (max-width: 900px) {
+    .portifolio-inicial .grade-portifolio {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 190px;
+    }
+}
+
+@media (max-width: 600px) {
+    .portifolio-inicial .grade-portifolio {
+        grid-auto-rows: 160px;
+        gap: 10px;
+    }
+
+    .portifolio-inicial .item-portifolio-simples figcaption {
+        margin: 8px;
+        padding: 6px 8px;
+        font-size: 0.72rem;
+    }
+}
+
 .texto-bloco {
     position: relative;
     padding: 8px 4px 8px 22px;
@@ -1041,6 +1075,68 @@ h3 {
 .texto-bloco h2 {
     margin-top: 0;
     font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+.grade-bastidores {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+        "credenciamento credenciamento video"
+        "show controle controle";
+    grid-auto-rows: minmax(220px, auto);
+    gap: 20px;
+}
+
+.grade-bastidores .cartao-instagram {
+    border-top-width: 4px;
+    border-radius: 6px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
+.grade-bastidores .cartao-video {
+    grid-area: video;
+}
+
+.grade-bastidores .cartao-show {
+    grid-area: show;
+}
+
+.grade-bastidores .cartao-controle {
+    grid-area: controle;
+}
+
+.grade-bastidores .cartao-credenciamento {
+    grid-area: credenciamento;
+}
+
+.grade-bastidores .cartao-instagram img,
+.grade-bastidores .cartao-instagram video {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.grade-bastidores .cartao-credenciamento img {
+    aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 900px) {
+    .grade-bastidores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "credenciamento credenciamento"
+            "video show"
+            "controle controle";
+    }
+}
+
+@media (max-width: 600px) {
+    .grade-bastidores {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "credenciamento"
+            "video"
+            "show"
+            "controle";
+    }
 }
 
 .leia-mais {
